@@ -1,14 +1,9 @@
-
 # Ex09 Event Registration Web Application
-
 # Date:
-07-12-2026
-
 # AIM:
-To design, develop and deploy a web application for event registration.
+To design, develop and deploy a web application for event registration.git checkout --ours README.md
 
 # DESIGN STEPS:
-
 ## Step 1:
 Create a new frame.
 
@@ -27,7 +22,7 @@ Create pages based on your need and link them.
 ## Step 6:
 Validate the HTML and CSS code.
 
-## Step 7:
+## Step 6:
 Publish the website in the given URL.
 
 # DESIGN TOOL:
@@ -35,7 +30,8 @@ Figma
 
 # CODE:
 ```
-!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -267,11 +263,7 @@ Figma
 
 </body>
 </html>
-
 ```
-
 # OUTPUT:
-
-
 # RESULT:
-Thus, the Event Registration Web Application was designed and developed successfully using HTML and CSS.
+The program to design, develop and deploy a web application for event registration is completed successfully.
